@@ -1,0 +1,38 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: hsl(0, 5%, 96%);
+}
+#hdng{
+    position: relative;
+    font-weight: bolder;
+    font-size: 3.2em;
+}
+#rolldice{
+    border-radius: 7px;
+    background-color: hsl(209, 74%, 78%);
+    cursor: pointer;
+    font-size: 1.1rem;
+    padding-left: 10px;
+    margin: 0px 5px;
+}
+#rolldice:hover{
+    background-color: hsl(209, 87%, 70%);
+}
+#rolldice:active{
+    background-color: hsl(209, 87%, 85%);
+}
+#diceout {
+    padding-top: 10px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+#ndice{
+    text-align: center;
+}
+#diceimg img{
+    width: 150px;
+    margin: 5px;  
+}
